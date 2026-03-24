@@ -1,0 +1,35 @@
+Act as a Senior Frontend Engineer and Product Designer. Refine my 'Tessera Labs' SaaS Studio website built with React, Tailwind CSS, and Framer Motion. 
+
+### 1. Visual Identity & UI Polish
+- Theme: Midnight Slate (#0f172a) with high-end "Glassmorphism" (backdrop-blur-md, border-white/10).
+- Accents: Gradient text and borders using Electric Indigo (#6366f1) to Teal (#14b8a6).
+- Interactions: Ensure the 'layoutId' expansion from the grid card to the modal is buttery smooth. Add a subtle 'Glow' effect to the active product card.
+
+### 2. Product Data: ApplyFlow (The Anchor App)
+Update the 'ApplyFlow' card and expanded modal with this high-transparency content:
+- Title: "ApplyFlow"
+- Subtitle: "Optimized for Workday® Platforms"
+- Description: "A sovereign automation utility designed to streamline the tedious parts of Workday® job applications. Turn 15 minutes of manual entry into 30 seconds of automated mapping while keeping 100% of your data local."
+- Feature List:
+    * "Local-First Architecture: Your resume data never leaves your browser."
+    * "Intelligent Field Mapping: Automatically detects and fills Workday application schemas."
+    * "Zero Telemetry: No tracking, no cookies, no background data collection."
+    * "Human-in-the-Loop: You maintain final review and submission control."
+- Pricing: "$15.00 / Year (Personal License)"
+- CTA Button: "Get Extension" (linking to a placeholder store URL).
+
+### 3. Regulatory & Trust Infrastructure (CRITICAL)
+Add a professional, low-contrast footer to the main landing page containing:
+- Links: 'Privacy Policy', 'Terms of Service', 'Refund Policy', and 'Support'.
+- Functionality: When clicked, these should open a clean, readable text modal or a slide-over.
+- Content for Privacy: Highlight that no user data is stored on Tessera Labs servers.
+- Content for Refund: State a "14-day no-questions-asked refund policy."
+- Trademark Disclaimer: "ApplyFlow is an independent utility and is not affiliated with, endorsed by, or sponsored by Workday, Inc. Workday® is a registered trademark of Workday, Inc."
+- Copyright: "© 2026 Tessera Labs. Built in Texas with a focus on privacy and craft."
+
+### 4. Technical Specifications
+- Icons: Use 'lucide-react' (Shield for privacy, Zap for speed, Globe for local-first).
+- Responsiveness: Ensure the modal is fully scrollable and legible on mobile devices.
+- Close Mechanism: Include a clear 'X' icon and 'Escape' key listener to close the expanded modal.
+
+Please provide the updated App.jsx and the corresponding Tailwind/CSS configurations.

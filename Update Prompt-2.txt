@@ -1,0 +1,32 @@
+### TASK: Refactor ApplyFlow Product Window & Legal Architecture
+Refactor the ApplyFlow modal on the Tessera Labs site to move from a developer-focused prototype to a production-ready, universal professional utility. Ensure all legal relationships for 'Tessera Applications LLC' are correctly represented for payment processor audit.
+
+### 1. BRAND & LEGAL ARCHITECTURE (Texas LLC Compliance)
+- **Footer Update:** Implement a global footer: "© 2026 Tessera Applications LLC. Tessera Labs is the digital innovation studio of Tessera Applications LLC. All rights reserved."
+- **Modal Disclaimer:** At the bottom of the ApplyFlow window, add:
+  "ApplyFlow is a product of Tessera Labs, a division of Tessera Applications LLC. This tool is an independent utility and is not affiliated with, sponsored by, or endorsed by Workday, Inc. or any other job platform. Trademarks are property of their respective owners."
+
+### 2. UNIVERSAL VALUE PROPOSITION (Beyond Engineering)
+- **Headline:** "The Deterministic Engine for Workday® Applications."
+- **Sub-headline:** "Bypass the 'Workday Tax.' Turn 15 minutes of manual entry into 30 seconds of automated mapping for any professional role."
+- **Targeting:** Shift language to appeal to 'Senior Professionals, Specialists, and Leaders' across Tech, Finance, Operations, and Healthcare.
+
+### 3. UPDATED FEATURE PILLS (Glassmorphism Style)
+Implement these 4 cards with `backdrop-filter: blur(12px)` and `rgba(255, 255, 255, 0.05)` backgrounds:
+1. **Multi-Profile Personas:** Manage and swap between 'Specialist/IC', 'Leadership', and 'Consultant' resumes instantly to match any Job Description.
+2. **Sovereign Data Architecture:** 100% Local-First. Your resume data stays encrypted in your browser storage. No external databases, no telemetry.
+3. **Deterministic Field Mapping:** Precise injection using Workday-native `data-automation-id` selectors. Reliable automation without AI hallucinations.
+4. **Human-in-the-Loop:** We handle the tedious mapping; you maintain final review and submission control.
+
+### 4. PRICING & CONVERSION FLOW
+- **Pricing:** "$19.00 One-Time (Personal License)" — Emphasize 'Lifetime Access' and 'No Subscriptions'.
+- **Primary CTA:** "Get ApplyFlow" (Button with subtle pulse/shimmer effect, linking to Lemon Squeezy).
+- **Secondary CTA:** "Try 3 applications for free" (Link to Chrome Web Store).
+
+### 5. TECHNICAL INSTRUCTIONS FOR EXTENSION LOGIC
+- **Event Dispatching:** Ensure the injector triggers 'input', 'change', and 'blur' events for all fields to satisfy React/Angular state on Workday.
+- **SPA Handling:** Use a MutationObserver to detect page transitions within the Workday Single Page App and re-initiate the 'Fill' button.
+
+### INITIAL ACTION:
+1. Audit the existing `index.html` and `styles.css`. 
+2. Propose a layout for the 'Multi-Profile' visual (a small UI mock showing a profile switcher) before applying the code changes.

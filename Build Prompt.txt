@@ -1,0 +1,33 @@
+Act as an expert Frontend Engineer. Build a high-performance, single-page 'SaaS Studio' portfolio website using React, Tailwind CSS, and Framer Motion.
+
+### 1. Visual Design & Branding
+- Theme: Dark mode professional. Background: Deep slate (#0f172a).
+- Aesthetic: Modern "Glassmorphism" with vibrant accents.
+- Card Style: Interactive grid cards with 'backdrop-blur', subtle borders, and a hover-lift effect.
+- Color Palette: Electric Indigo (#6366f1) and Teal (#14b8a6) for gradients and primary buttons.
+
+### 2. Core Functionality: The Interactive Grid
+- Implement a responsive 3-column grid (1-col on mobile).
+- Each card represents a product. 
+- Use Framer Motion's 'layoutId' for a "Shared Layout Animation." When a card is clicked, it must smoothly expand into a centered, high-detail modal (not just a popup).
+
+### 3. Product Content (Data Array)
+Create a data object for the products. The primary item is "WorkdayFlow":
+- Tagline: "Privacy-first browser automation for job seekers."
+- Features: ["Local-First Architecture", "30-Second Auto-fill", "Zero Telemetry/Tracking"]
+- Cost: "$15.00 / Year (Personal License)"
+- Legal Disclaimer: "WorkdayFlow is an independent utility and is not affiliated with, endorsed by, or sponsored by Workday, Inc. Users are responsible for ensuring compliance with platform Terms of Service."
+- CTA: A prominent 'Get Extension' button.
+
+### 4. Layout Requirements
+- Header: A minimalist 'Studio' logo on the left and a 'Contact' link on the right.
+- Hero Section: A clean H1: "Sovereign Tools for the Modern Web." and a subtext about shipping polished apps every 3 weeks.
+- Footer: Professional links for 'Privacy Policy', 'Terms of Service', and 'Support' (use placeholders for now).
+
+### 5. Technical Constraints
+- Use 'lucide-react' for clean, consistent icons (e.g., Shield, Zap, MousePointer).
+- Ensure the modal is scrollable on small screens.
+- Use a 'Close' button (X icon) in the top right of the expanded modal.
+- The site must be "Read-Only" with no complex backend required (use hardcoded data for the grid).
+
+Please provide the complete code for 'App.jsx' and the necessary Tailwind configuration/CSS to make the glassmorphism and gradients pop.

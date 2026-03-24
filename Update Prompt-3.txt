@@ -1,0 +1,24 @@
+### TASK: Refactor Messaging for 'Multi-Resume Profiles'
+The current 'Persona' messaging feels like the app is generating identities. Refactor this to emphasize user-controlled resume management and professional switching.
+
+### 1. TERMINOLOGY SWAP
+- **Remove:** 'Personas', 'Identity Generation', 'AI Roles'.
+- **Replace with:** 'Resume Profiles', 'Professional Versions', 'Context Switching'.
+
+### 2. FEATURE PILL UPDATE (ApplyFlow Modal)
+Update the 'Multi-Profile' card with the following copy:
+- **Title:** Multi-Resume Profiles
+- **Description:** "Seamlessly manage and swap between different versions of your professional history (e.g., Specialist, Leadership, or Consulting) to perfectly match any job description in a single click."
+
+### 3. UNIVERSAL UTILITY AUDIT
+Ensure the examples used for the profiles appeal to a broad professional base:
+- **Example A:** "The Specialist" (Individual Contributor/Technical focus).
+- **Example B:** "The Leader" (Management/Director focus).
+- **Example C:** "The Consultant" (Fractional/Contract focus).
+
+### 4. SOVEREIGN REINFORCEMENT
+Ensure the sub-text clearly states: "You maintain total control. We simply store your pre-defined resume versions locally for instant mapping."
+
+### INITIAL ACTION:
+1. Scan the codebase for the string "Persona" and "Identity".
+2. Provide a list of all text replacements for approval before executing the refactor.
